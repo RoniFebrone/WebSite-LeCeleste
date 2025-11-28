@@ -1,0 +1,120 @@
+{
+  "nav": {
+    "home": "Home",
+    "menu": "Menu",
+    "reservation": "Reservation",
+    "contact": "Contact",
+    "bookTable": "Book a Table"
+  },
+  "hero": {
+    "welcome": "Welcome to",
+    "title": "LE CÉLESTE",
+    "subtitle": "Refined French Cuisine",
+    "description": "A gastronomic experience inspired by the stars.",
+    "viewMenu": "View Menu"
+  },
+  "about": {
+    "title": "About Us",
+    "subtitle": "Our Story",
+    "description": "Since 1985, Le Céleste has embodied the excellence of French gastronomy. Nestled in the heart of Paris, our restaurant invites you on a culinary journey where each dish tells a story, where each flavor evokes emotion. Our Michelin-starred chef, trained in France's greatest houses, creates culinary works of art that celebrate traditions while embracing innovation.",
+    "story": "Inspired by celestial beauty and timeless elegance, Le Céleste is much more than a restaurant - it's a destination where gastronomy meets art, where every evening becomes an unforgettable memory."
+  },
+  "signature": {
+    "title": "Our Signature Dishes",
+    "subtitle": "Excellence in Every Bite"
+  },
+  "dishes": {
+    "coqAuVin": {
+      "name": "Coq au Vin",
+      "description": "Chicken slow-cooked in Burgundy red wine, accompanied by mushrooms and bacon, served with sautéed potatoes."
+    },
+    "bouillabaisse": {
+      "name": "Bouillabaisse",
+      "description": "Traditional Mediterranean fish soup, prepared with the freshest fish, served with rouille and croutons."
+    },
+    "magretCanard": {
+      "name": "Duck Magret",
+      "description": "Perfectly grilled duck magret, served with a honey and fig sauce, accompanied by seasonal vegetables."
+    },
+    "ratatouille": {
+      "name": "Provençal Ratatouille",
+      "description": "Sun-kissed vegetables slowly simmered, revealing authentic Mediterranean flavors, served with basmati rice."
+    },
+    "beefBourguignon": {
+      "name": "Beef Bourguignon",
+      "description": "Beef braised in Burgundy red wine with vegetables, a French classic reinvented with a modern touch."
+    },
+    "tarteTatin": {
+      "name": "Tarte Tatin",
+      "description": "Caramelized upside-down apple tart, served warm with a scoop of Madagascar vanilla ice cream."
+    }
+  },
+  "menu": {
+    "title": "Our Complete Menu",
+    "subtitle": "Discover Our Menu",
+    "entrees": "Starters",
+    "mainCourses": "Main Courses",
+    "desserts": "Desserts",
+    "wines": "Wines",
+    "viewFullMenu": "View Full Menu"
+  },
+  "reservation": {
+    "title": "Book Your Table",
+    "subtitle": "Experience the Unforgettable",
+    "form": {
+      "name": "Full Name",
+      "email": "Email",
+      "date": "Date",
+      "time": "Time",
+      "guests": "Number of Guests",
+      "phone": "Phone",
+      "specialRequests": "Special Requests",
+      "submit": "Book Now",
+      "namePlaceholder": "Your name",
+      "emailPlaceholder": "your@email.com",
+      "phonePlaceholder": "+33 1 23 45 67 89",
+      "specialRequestsPlaceholder": "Allergies, dietary preferences, etc."
+    },
+    "success": "Reservation confirmed! We will contact you soon.",
+    "error": "An error occurred. Please try again."
+  },
+  "testimonials": {
+    "title": "What Our Clients Say",
+    "subtitle": "Testimonials"
+  },
+  "testimonial": {
+    "marie": {
+      "name": "Marie Dubois",
+      "text": "An absolutely magical experience! Each dish was a work of art. The service was impeccable and the atmosphere, simply enchanting."
+    },
+    "antoine": {
+      "name": "Antoine Martin",
+      "text": "The best French restaurant I have ever visited. The chef created flavors I will never forget. Absolutely must return!"
+    },
+    "elise": {
+      "name": "Élise Rousseau",
+      "text": "A perfect evening for our anniversary. The attention to detail and exceptional quality of each dish made this experience unforgettable."
+    },
+    "pierre": {
+      "name": "Pierre Lefebvre",
+      "text": "Le Céleste exceeded all my expectations. The perfect combination of tradition and culinary innovation. A true Parisian gem."
+    }
+  },
+  "contact": {
+    "title": "Contact & Location",
+    "subtitle": "Come Visit Us",
+    "address": "Address",
+    "hours": "Hours",
+    "phone": "Phone",
+    "email": "Email",
+    "addressValue": "15 Rue de la Lune, 75002 Paris, France",
+    "hoursValue": "Tuesday - Sunday: 7:00 PM - 11:00 PM\nMonday: Closed",
+    "phoneValue": "+33 1 42 36 78 90",
+    "emailValue": "contact@leceleste.fr"
+  },
+  "footer": {
+    "rights": "© Le Céleste – All rights reserved",
+    "follow": "Follow Us"
+  }
+}
+

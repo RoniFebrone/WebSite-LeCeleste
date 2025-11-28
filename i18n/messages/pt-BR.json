@@ -1,0 +1,120 @@
+{
+  "nav": {
+    "home": "Início",
+    "menu": "Cardápio",
+    "reservation": "Reserva",
+    "contact": "Contato",
+    "bookTable": "Reservar Mesa"
+  },
+  "hero": {
+    "welcome": "Bem-vindo ao",
+    "title": "LE CÉLESTE",
+    "subtitle": "Culinária Francesa Refinada",
+    "description": "Uma experiência gastronômica inspirada pelas estrelas.",
+    "viewMenu": "Ver Cardápio"
+  },
+  "about": {
+    "title": "Sobre Nós",
+    "subtitle": "Nossa História",
+    "description": "Desde 1985, Le Céleste personifica a excelência da gastronomia francesa. Aninhado no coração de Paris, nosso restaurante convida você a uma jornada culinária onde cada prato conta uma história, onde cada sabor evoca emoção. Nosso chef estrelado, formado nas maiores casas da França, cria obras de arte culinárias que celebram as tradições enquanto abraçam a inovação.",
+    "story": "Inspirado pela beleza celestial e pela elegância atemporal, Le Céleste é muito mais que um restaurante - é um destino onde a gastronomia encontra a arte, onde cada noite se torna uma memória inesquecível."
+  },
+  "signature": {
+    "title": "Nossos Pratos Signature",
+    "subtitle": "Excelência a Cada Mordida"
+  },
+  "dishes": {
+    "coqAuVin": {
+      "name": "Coq au Vin",
+      "description": "Frango cozido lentamente em vinho tinto da Borgonha, acompanhado de cogumelos e bacon, servido com batatas salteadas."
+    },
+    "bouillabaisse": {
+      "name": "Bouillabaisse",
+      "description": "Sopa de peixe mediterrânea tradicional, preparada com os peixes mais frescos, servida com rouille e croutons."
+    },
+    "magretCanard": {
+      "name": "Magret de Pato",
+      "description": "Magret de pato grelhado à perfeição, servido com molho de mel e figos, acompanhado de legumes da estação."
+    },
+    "ratatouille": {
+      "name": "Ratatouille Provençal",
+      "description": "Legumes do sol cozidos lentamente, revelando sabores mediterrâneos autênticos, servidos com arroz basmati."
+    },
+    "beefBourguignon": {
+      "name": "Bœuf Bourguignon",
+      "description": "Carne bovina refogada em vinho tinto da Borgonha com legumes, um clássico francês reinventado com um toque moderno."
+    },
+    "tarteTatin": {
+      "name": "Tarte Tatin",
+      "description": "Torta de maçã invertida caramelizada, servida morna com uma bola de sorvete de baunilha de Madagascar."
+    }
+  },
+  "menu": {
+    "title": "Nosso Cardápio Completo",
+    "subtitle": "Descubra Nossa Carta",
+    "entrees": "Entradas",
+    "mainCourses": "Pratos Principais",
+    "desserts": "Sobremesas",
+    "wines": "Vinhos",
+    "viewFullMenu": "Ver Cardápio Completo"
+  },
+  "reservation": {
+    "title": "Reserve Sua Mesa",
+    "subtitle": "Viva uma Experiência Inesquecível",
+    "form": {
+      "name": "Nome completo",
+      "email": "Email",
+      "date": "Data",
+      "time": "Horário",
+      "guests": "Número de pessoas",
+      "phone": "Telefone",
+      "specialRequests": "Pedidos especiais",
+      "submit": "Reservar Agora",
+      "namePlaceholder": "Seu nome",
+      "emailPlaceholder": "seu@email.com",
+      "phonePlaceholder": "+33 1 23 45 67 89",
+      "specialRequestsPlaceholder": "Alergias, preferências alimentares, etc."
+    },
+    "success": "Reserva confirmada! Entraremos em contato em breve.",
+    "error": "Ocorreu um erro. Por favor, tente novamente."
+  },
+  "testimonials": {
+    "title": "O Que Nossos Clientes Dizem",
+    "subtitle": "Depoimentos"
+  },
+  "testimonial": {
+    "marie": {
+      "name": "Marie Dubois",
+      "text": "Uma experiência absolutamente mágica! Cada prato era uma obra de arte. O serviço foi impecável e o ambiente, simplesmente envolvente."
+    },
+    "antoine": {
+      "name": "Antoine Martin",
+      "text": "O melhor restaurante francês que já visitei. O chef criou sabores que nunca esquecerei. Definitivamente voltarei!"
+    },
+    "elise": {
+      "name": "Élise Rousseau",
+      "text": "Uma noite perfeita para nosso aniversário. A atenção aos detalhes e a qualidade excepcional de cada prato tornaram esta experiência inesquecível."
+    },
+    "pierre": {
+      "name": "Pierre Lefebvre",
+      "text": "Le Céleste superou todas as minhas expectativas. A combinação perfeita entre tradição e inovação culinária. Uma verdadeira joia parisiense."
+    }
+  },
+  "contact": {
+    "title": "Contato & Localização",
+    "subtitle": "Venha Nos Visitar",
+    "address": "Endereço",
+    "hours": "Horários",
+    "phone": "Telefone",
+    "email": "Email",
+    "addressValue": "15 Rue de la Lune, 75002 Paris, França",
+    "hoursValue": "Terça - Domingo: 19h00 - 23h00\nSegunda: Fechado",
+    "phoneValue": "+33 1 42 36 78 90",
+    "emailValue": "contact@leceleste.fr"
+  },
+  "footer": {
+    "rights": "© Le Céleste – Todos os direitos reservados",
+    "follow": "Siga-nos"
+  }
+}
+

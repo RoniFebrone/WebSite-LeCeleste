@@ -1,0 +1,120 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "menu": "Menu",
+    "reservation": "Réservation",
+    "contact": "Contact",
+    "bookTable": "Réserver une Table"
+  },
+  "hero": {
+    "welcome": "Bienvenue au",
+    "title": "LE CÉLESTE",
+    "subtitle": "Cuisine Française Raffinée",
+    "description": "Une expérience gastronomique inspirée par les étoiles.",
+    "viewMenu": "Voir le Menu"
+  },
+  "about": {
+    "title": "À Propos",
+    "subtitle": "Notre Histoire",
+    "description": "Depuis 1985, Le Céleste incarne l'excellence de la gastronomie française. Niché au cœur de Paris, notre restaurant vous invite à un voyage culinaire où chaque plat raconte une histoire, où chaque saveur évoque l'émotion. Notre chef étoilé, formé dans les plus grandes maisons de France, crée des œuvres d'art culinaires qui célèbrent les traditions tout en embrassant l'innovation.",
+    "story": "Inspiré par la beauté céleste et l'élégance intemporelle, Le Céleste est bien plus qu'un restaurant - c'est une destination où la gastronomie rencontre l'art, où chaque soirée devient un souvenir inoubliable."
+  },
+  "signature": {
+    "title": "Nos Plats Signature",
+    "subtitle": "L'Excellence à Chaque Bouchée"
+  },
+  "dishes": {
+    "coqAuVin": {
+      "name": "Coq au Vin",
+      "description": "Poulet mijoté dans un vin rouge de Bourgogne, accompagné de champignons et de lardons, servi avec des pommes de terre sautées."
+    },
+    "bouillabaisse": {
+      "name": "Bouillabaisse",
+      "description": "Soupe de poissons méditerranéenne traditionnelle, préparée avec les poissons les plus frais, servie avec rouille et croûtons."
+    },
+    "magretCanard": {
+      "name": "Magret de Canard",
+      "description": "Magret de canard grillé à la perfection, servi avec une sauce au miel et aux figues, accompagné de légumes de saison."
+    },
+    "ratatouille": {
+      "name": "Ratatouille Provençale",
+      "description": "Légumes du soleil mijotés lentement, révélant des saveurs méditerranéennes authentiques, servis avec du riz basmati."
+    },
+    "beefBourguignon": {
+      "name": "Bœuf Bourguignon",
+      "description": "Bœuf braisé dans un vin rouge de Bourgogne avec des légumes, un classique français réinventé avec une touche moderne."
+    },
+    "tarteTatin": {
+      "name": "Tarte Tatin",
+      "description": "Tarte aux pommes renversée caramélisée, servie tiède avec une boule de glace à la vanille de Madagascar."
+    }
+  },
+  "menu": {
+    "title": "Notre Menu Complet",
+    "subtitle": "Découvrez Notre Carte",
+    "entrees": "Entrées",
+    "mainCourses": "Plats Principaux",
+    "desserts": "Desserts",
+    "wines": "Vins",
+    "viewFullMenu": "Voir le Menu Complet"
+  },
+  "reservation": {
+    "title": "Réservez Votre Table",
+    "subtitle": "Vivez une Expérience Inoubliable",
+    "form": {
+      "name": "Nom complet",
+      "email": "Email",
+      "date": "Date",
+      "time": "Heure",
+      "guests": "Nombre de personnes",
+      "phone": "Téléphone",
+      "specialRequests": "Demandes spéciales",
+      "submit": "Réserver Maintenant",
+      "namePlaceholder": "Votre nom",
+      "emailPlaceholder": "votre@email.com",
+      "phonePlaceholder": "+33 1 23 45 67 89",
+      "specialRequestsPlaceholder": "Allergies, préférences alimentaires, etc."
+    },
+    "success": "Réservation confirmée ! Nous vous contacterons bientôt.",
+    "error": "Une erreur s'est produite. Veuillez réessayer."
+  },
+  "testimonials": {
+    "title": "Ce Que Disent Nos Clients",
+    "subtitle": "Témoignages"
+  },
+  "testimonial": {
+    "marie": {
+      "name": "Marie Dubois",
+      "text": "Une expérience absolument magique ! Chaque plat était une œuvre d'art. Le service était impeccable et l'ambiance, tout simplement envoûtante."
+    },
+    "antoine": {
+      "name": "Antoine Martin",
+      "text": "Le meilleur restaurant français que j'aie jamais visité. Le chef a créé des saveurs que je n'oublierai jamais. À refaire absolument !"
+    },
+    "elise": {
+      "name": "Élise Rousseau",
+      "text": "Une soirée parfaite pour notre anniversaire. L'attention aux détails et la qualité exceptionnelle de chaque plat ont rendu cette expérience inoubliable."
+    },
+    "pierre": {
+      "name": "Pierre Lefebvre",
+      "text": "Le Céleste a dépassé toutes mes attentes. La combinaison parfaite entre tradition et innovation culinaire. Un véritable bijou parisien."
+    }
+  },
+  "contact": {
+    "title": "Contact & Localisation",
+    "subtitle": "Venez Nous Rendre Visite",
+    "address": "Adresse",
+    "hours": "Horaires",
+    "phone": "Téléphone",
+    "email": "Email",
+    "addressValue": "15 Rue de la Lune, 75002 Paris, France",
+    "hoursValue": "Mardi - Dimanche: 19h00 - 23h00\nLundi: Fermé",
+    "phoneValue": "+33 1 42 36 78 90",
+    "emailValue": "contact@leceleste.fr"
+  },
+  "footer": {
+    "rights": "© Le Céleste – Tous droits réservés",
+    "follow": "Suivez-nous"
+  }
+}
+
